@@ -9,8 +9,10 @@
 <meta property="og:title" content="AeroMetrics — Panel del sector aerocomercial argentino" />
 <meta property="og:description" content="AeroMetrics: panel estadístico del tráfico aerocomercial argentino. Pasajeros, vuelos, rutas, aeropuertos y aerolíneas con datos de ANAC, 2001–2026." />
 <meta property="og:locale" content="es_AR" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<title>AeroMetrics — Panel del sector aerocomercial</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="robots" content="noindex, nofollow" />
+<title>TESTER · AeroMetrics — Panel del sector aerocomercial</title>
+<meta name="claude:search" content="Versión de prueba de AeroMetrics, el panel estadístico del tráfico aerocomercial argentino. Permite revisar cambios antes de publicarlos, como el resumen anual, con mapas, rankings, aeropuertos, rutas y aerolíneas sobre fondo azul oscuro." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;700&family=Aldrich&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -711,9 +713,14 @@
   .ranking-search{width:100%;background:var(--surface-2);border:1px solid var(--border);border-radius:99px;color:var(--text);font:500 12.5px Montserrat,sans-serif;padding:7px 14px;outline:none;}
   .ranking-search:focus{border-color:var(--primary);}
 </style>
+<style>
+  .tester-badge{position:fixed;right:14px;bottom:14px;z-index:1500;pointer-events:none;background:#FFD54A;color:#0B1D2D;font:700 12px Montserrat,sans-serif;padding:6px 12px;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.4);}
+</style>
+<script>window.__AM_VISTA_PREVIA_ANUAL = true;</script>
 </head>
 <body>
 <div id="root"></div>
+<div class="tester-badge">Versión tester</div>
 
 
 
@@ -721,9 +728,9 @@
 
 
 
-<script defer src="/geo.js?v=15f26bd2"></script>
-<script defer src="/data.js?v=f357d3c7"></script>
-<script defer src="/app.js?v=364ebc49"></script>
+<script defer src="geo.js?v=15f26bd2"></script>
+<script defer src="data.js?v=f357d3c7"></script>
+<script defer src="app.js?v=4d195f95"></script>
 <noscript>AeroMetrics necesita JavaScript para mostrar los gráficos.</noscript>
 </body>
 </html>

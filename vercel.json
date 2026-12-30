@@ -1,4 +1,10 @@
 {
+  "git": {
+    "deploymentEnabled": {
+      "tester": false,
+      "claude/project-thread-8hyrvd": false
+    }
+  },
   "cleanUrls": true,
   "headers": [
     {
